@@ -1,0 +1,14 @@
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.GeneratedMSBuildEditorConfig.editorconfig
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.AssemblyInfoInputs.cache
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.AssemblyInfo.cs
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.csproj.CoreCompileInputs.cache
+d:\CodeYou\August_2025\Number_Check\Number_Check\bin\Debug\net10.0\Number_Check.exe
+d:\CodeYou\August_2025\Number_Check\Number_Check\bin\Debug\net10.0\Number_Check.deps.json
+d:\CodeYou\August_2025\Number_Check\Number_Check\bin\Debug\net10.0\Number_Check.runtimeconfig.json
+d:\CodeYou\August_2025\Number_Check\Number_Check\bin\Debug\net10.0\Number_Check.dll
+d:\CodeYou\August_2025\Number_Check\Number_Check\bin\Debug\net10.0\Number_Check.pdb
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.dll
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\refint\Number_Check.dll
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.pdb
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\Number_Check.genruntimeconfig.cache
+d:\CodeYou\August_2025\Number_Check\Number_Check\obj\Debug\net10.0\ref\Number_Check.dll
